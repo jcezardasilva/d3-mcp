@@ -1,0 +1,27 @@
+{
+  "name": "d3-mcp",
+  "version": "0.1.0",
+  "description": "MCP server com FastMCP e renderização de Sankey com D3",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "fastmcp dev src/index.ts",
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "d3-sankey": "^0.12.3",
+    "fastmcp": "^3.32.0",
+    "jsdom": "^25.0.1",
+    "sharp": "^0.33.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/d3-sankey": "^0.12.5",
+    "@types/jsdom": "^27.0.0",
+    "@types/node": "^22.13.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
