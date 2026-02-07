@@ -5,7 +5,9 @@ Servidor MCP em Node.js usando FastMCP e D3 para gerar gráficos Sankey em SVG/P
 ## Recursos
 
 - Resource: `data://sankey/sample` (dados de exemplo)
-- Tool: `render_sankey_svg`
+- Resource: `data://wordcloud/sample` (dados de exemplo)
+- Tool: `render_sankey_chart`
+- Tool: `render_wordcloud_chart`
 
 ## Uso
 
@@ -21,7 +23,8 @@ Rodar em modo http-streamable (produção):
 
 - `npm start`
 
-A ferramenta `render_sankey_svg` retorna PNG por padrão. Use `format: "svg"` para retornar SVG. Use `useSample: true` para gerar com o resource de exemplo.
+A ferramenta `render_sankey_chart` retorna PNG por padrão. Use `format: "svg"` para retornar SVG. Use `useSample: true` para gerar com o resource de exemplo.
+A ferramenta `render_wordcloud_chart` retorna PNG por padrão. Use `format: "svg"` para retornar SVG. Use `useSample: true` para gerar com o resource de exemplo.
 
 Endpoint padrão: http://localhost:8080/mcp
 

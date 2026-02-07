@@ -1,14 +1,16 @@
 import { FastMCP } from "fastmcp";
 import { registerSankeyService } from "./services/sankeyService.js";
+import { registerWordCloudService } from "./services/wordCloudService.js";
 
 const server = new FastMCP({
-  name: "d3-sankey-mcp",
+  name: "d3-charts-mcp",
   version: "0.1.0",
   instructions:
-    "Use a ferramenta render_sankey_svg para gerar um SVG de Sankey a partir de dados. O recurso data://sankey/sample fornece dados de exemplo.",
+    "Use render_sankey_chart e render_wordcloud_chart para gerar gráficos (PNG por padrão). Recursos: data://sankey/sample e data://wordcloud/sample.",
 });
 
 registerSankeyService(server);
+registerWordCloudService(server);
 
 server.start({
   transportType: "httpStream",
